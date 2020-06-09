@@ -16,10 +16,6 @@ We have a public slack channel available at [#alumni.](https://gsa-tts.slack.com
 ## What we do
 The alumni mixer will commence once a quarter for one hour. Each session will feature a presenter or panel, providing them to share their experiences and perspectives with current and past members of TTS.  
 
-### We work towards the following: 
-This community allows technical staff and leadership from across government to share their experiences and lessons learned implementing identity solutions.  
-We aim to help reduce the learning curve associated with individual agencies, bureaus, and offices adopting multi-factor authentication, ID proofing, and other identity solutions. The Identity Community will allow agencies to learn from one another, sharing technical know-how. 
-
 ## Who We Are
 The alumni mixer is co lead by Norah and Brian.  
 
