@@ -11,7 +11,7 @@ xx July 2020: Alumni Panel
 
 ## Join
 
-Join and continue the conversation on slack!  We have a public slack channel available at [#alumni.](https://gsa-tts.slack.com/archives/C0DH5B68Y) Request access [here.  ](https://docs.google.com/forms/d/e/1FAIpQLSfFoLTRV00g1iIEZv404wJ0BRwNc6CPKbyXMCeXLjDKDv9g4Q/viewform)
+Join and continue the conversation on slack!  We have a public slack channel available at [#alumni.](https://gsa-tts.slack.com/archives/C0DH5B68Y) 
 
 ## What we do
 The alumni mixer will commence once a quarter for one hour. Each session will feature a presenter or panel, providing them to share their experiences and perspectives with current and past members of TTS.  
