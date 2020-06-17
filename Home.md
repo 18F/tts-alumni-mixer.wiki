@@ -16,10 +16,6 @@ Join and continue the conversation on slack!  We have a public slack channel ava
 ## What we do
 The alumni mixer will commence once a quarter for one hour. Each session will feature a presenter or panel, providing them to share their experiences and perspectives with current and past members of TTS.  
 
-## Who We Are
-The alumni mixer is co lead by Norah and Brian.  
+  
 
-Norah ...
-
-Brian Fox, an 18F Strategist and member of the login.gov team.  Prior to working as a member of the 18F Strategy team, he led Systems Development at USGS’s National Geospatial Technical Operations Center (NGTOC) where he oversaw development activity in support of The National Map.  Prior to leading NGTOC's Systems Development Branch, Brian supported the National Geospatial-Intelligence Agency in a variety of roles, including joint military assignments in the United States and overseas.
 
