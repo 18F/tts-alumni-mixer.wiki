@@ -5,7 +5,7 @@ We know that many TTS folks are interested in continuing to serve the public or 
 
 ## Upcoming Meetings
 
-xx July 2020: Alumni Panel
+20 August 2020: Alumni Panel
 
 ## Past Meetings
 
