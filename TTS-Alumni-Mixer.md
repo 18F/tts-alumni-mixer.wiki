@@ -1,6 +1,6 @@
-The TTS Alumni Network is to help those that have served in TTS an opportunity to stay connected.  To facilitate this connection, we'll be helping alumni and staff at TTS to come together and share their stories and experiences.  We are organizing events for current TTS staff and alumni, and of course, using the existing channels on slack, facebook, and google groups to encourage alumni and staff to stay involved. 
+The TTS Alumni Network will help connect those that have or are serving TTS.  To facilitate this connection, we'll be helping alumni and staff at TTS to come together and share their stories and experiences.  We are organizing events for current TTS staff and alumni, and of course, using the existing channels on slack, facebook, and google groups to encourage alumni and staff to stay involved. 
 
-Our recurring event, the TTS Alumni Mixer will help to:  
+Our recurring event, the TTS Alumni Network Mixer will help to:  
 * Build networks between current and past TTS’rs
 * Share stories of what folks are doing after TTS and how they found those opportunities
 * Build knowledge around how to continue working in government after TTS
