@@ -7,7 +7,7 @@ Our recurring event, the TTS Alumni Mixer will help to:
 
 ## Upcoming mixers
 
-20 August 2020: Alumni Panel
+[20 August 2020: Alumni Panel](https://github.com/18F/tts-alumni-mixer/wiki/20-August-2020:-Alumni-Panel)
 
 ## Past meetings
 
