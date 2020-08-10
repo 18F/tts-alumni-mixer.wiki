@@ -2,7 +2,7 @@
 
 20th of August at 4pm (ET)
 
-Sharing stories from TTS alumni on how they continue to support government IT modernization efforts
+Sharing stories from TTS alumni on how they continue to support government IT modernization efforts after their initial tour with TTS
 
 Hosted by Anne Peterson, Brian Fox, and Norah Maki
 
