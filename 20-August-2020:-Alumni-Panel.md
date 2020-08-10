@@ -1,25 +1,25 @@
-**Alumni Panel**
+**TTS Alumni Panel**
 
-20th of August at 4pm (ET)
+August 20th, 2020 at 4pm (ET)
 
-Sharing stories from TTS alumni on how they continue to support government IT modernization efforts after their initial tour with TTS
+TTS alumni will share stories about how they continue to support government IT modernization efforts after their initial time with TTS.
 
-Hosted by Anne Peterson, Brian Fox, and Norah Maki
+Hosted by Anne Petersen, Brian Fox, and Norah Maki
 
 **Panelists include:**
 
-* Alexandra Porter - Data & Analytics Director for COEs, focus area lead for Data & Analytics
-* Colin MacArthur - chief of 
-* Hillary Jeffrey
-* Julia Elman
-* Kaitlin Devine
-* Zach Goldfine, Deputy CTO at VA
+* Alexandra Porter - Data & Analytics Director for Centers of Excellence, focus area lead for Data & Analytics
+* Colin MacArthur - 
+* Hillary Jeffrey -
+* Julia Elman -
+* Kaitlin Devine -
+* Zach Goldfine - Deputy CTO at VA
 
-The event will last one hour, with the opportunity for participants to ask questions of the panelists.  
+This panel is planned for one hour, including time for participants to ask questions of the panelists.  
 
 **Join via Zoom**
 
-...call details
+...call details forthcoming.
 
 
 
