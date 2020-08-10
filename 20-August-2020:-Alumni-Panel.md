@@ -16,6 +16,10 @@ Hosted by Anne Petersen, Brian Fox, and Norah Maki
 * Zach Goldfine - Deputy CTO at VA
 
 This panel is planned for one hour, including time for participants to ask questions of the panelists.  
+Event agenda:
+* 10 min introductions
+* 30m pre-planned Q&A
+* 20m open Q&A
 
 **Join via Zoom**
 
