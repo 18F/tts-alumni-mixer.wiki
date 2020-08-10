@@ -13,9 +13,11 @@ As a recurring event, the TTS Alumni Network Mixer will help to:
 
 ## Join
 
-*Slack: Join and continue the conversation on Slack!  We have a public Slack channel available at [#alumni.](https://gsa-tts.slack.com/archives/C0DH5B68Y) 
-* Facebook: 
-* Google Groups: 
+Be a part of the conversation, and feel free to join the following TTS Alumni focused groups: 
+
+* **Slack**: Join and continue the conversation on Slack!  We have a public Slack channel available at [#alumni.](https://gsa-tts.slack.com/archives/C0DH5B68Y) 
+* **Facebook**: 
+* **Google Groups**: join the TTS Alumni group in Google Groups by... 
 
 ## What we do
 We plan to host a TTS alumni virtual event approximately once a quarter. Each hour-long session will feature a presenter or panel who will share their experiences and perspectives with current and past members of TTS.  
