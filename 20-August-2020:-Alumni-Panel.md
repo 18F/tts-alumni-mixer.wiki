@@ -6,7 +6,7 @@ Sharing stories from TTS alumni on how they continue to support government IT mo
 
 Hosted by Anne Peterson, Brian Fox, and Norah Maki
 
-Panelists include: 
+**Panelists include: **
 
 * Alexandra Porter - Data & Analytics Director for COEs, focus area lead for Data & Analytics
 * Colin MacArthur - chief of 
@@ -16,5 +16,10 @@ Panelists include:
 * Zach Goldfine, Deputy CTO at VA
 
 The event will last one hour, with the opportunity for participants to ask questions of the panelists.  
+
+**Join via Zoom**
+
+...call details
+
 
 
