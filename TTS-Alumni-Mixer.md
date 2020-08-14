@@ -16,7 +16,7 @@ As a recurring event, the TTS alumni network mixer will help to:
 Be a part of the conversation, and feel free to join the following TTS alumni-focused groups: 
 
 * **Slack**: Join and continue the conversation on Slack!  We have a public Slack channel available at [#alumni.](https://gsa-tts.slack.com/archives/C0DH5B68Y) 
-* **Facebook**: join the TTS Alumni group on Facebook here: 
+* **Facebook**: join the TTS Alumni group on Facebook here: https://www.facebook.com/groups/ttsgov
 * **Google Groups**: join the TTS Alumni group in Google Groups here: https://groups.google.com/forum/?oldui=1#!forum/tts-alumni 
 
 ## What we do
