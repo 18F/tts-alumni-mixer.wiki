@@ -22,9 +22,9 @@ This panel is planned for one hour, including time for participants to ask quest
 * 30m pre-planned Q&A
 * 20m open Q&A
 
-**Join via Zoom**
+**Register and Join**
 
-...call details forthcoming.
+https://www.eventbrite.com/e/tts-alumni-panel-tickets-117005252861g.
 
 
 
