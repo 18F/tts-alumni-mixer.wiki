@@ -12,7 +12,7 @@ Hosted by Anne Petersen, Brian Fox, and Norah Maki
 * Colin MacArthur - Interim Director of Communities, Canadian Digital Service
 * Hillary Jeffrey - Senior developer with Cybersecurity and Infrastructure Security Agency (CISA)
 * Julia Elman - User Experience Lead for login.gov
-* Kaitlin Devine -
+* Kaitlin Devine - Director of the Division of Information Systems at CMS
 * Zach Goldfine - Deputy CTO at VA
 
 **Event agenda:**
