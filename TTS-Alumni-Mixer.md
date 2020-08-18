@@ -18,6 +18,7 @@ Be a part of the conversation, and feel free to join the following TTS alumni-fo
 * **Slack**: Join and continue the conversation on Slack!  We have a public Slack channel available at [#alumni.](https://gsa-tts.slack.com/archives/C0DH5B68Y) 
 * **Facebook**: join the TTS Alumni group on Facebook here: https://www.facebook.com/groups/ttsgov
 * **Google Groups**: join the TTS Alumni group in Google Groups here: https://groups.google.com/forum/?oldui=1#!forum/tts-alumni 
+** (email graybrooks@gmail.com if you have trouble joining) 
 
 ## What we do
 We plan to host a TTS alumni virtual event approximately once a quarter. Each hour-long session will feature a presenter or panel who will share their experiences and perspectives with current and past members of TTS.  
