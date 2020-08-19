@@ -16,7 +16,7 @@ As a recurring event, the TTS alumni network mixer will help to:
 Be a part of the conversation, and feel free to join the following TTS alumni-focused groups: 
 
 * **Slack:** Join and continue the conversation on Slack!  We have a public Slack channel available at [#alumni.](https://gsa-tts.slack.com/archives/C0DH5B68Y) 
-* **TTS Listserv:** To join our TTS Alumni Network Listserv, send an email from your email to: ttsalumni-subscribe-request@listserv.gsa.gov
+* **TTS Listserv:** To join our TTS Alumni Network Listserv, send an email to: ttsalumni-subscribe-request@listserv.gsa.gov
 * **Facebook:** join the TTS Alumni group on Facebook here: https://www.facebook.com/groups/ttsgov
 * **Google Groups:** join the TTS Alumni group in Google Groups here: https://groups.google.com/g/tts-alumni  
  (email graybrooks@gmail.com if you have trouble joining) 
