@@ -1,0 +1,24 @@
+**TTS Alumni Panel**
+
+November 17, 2020 at 4pm (ET)
+
+TTS alumni will share stories about how they continue to support local and state government IT modernization efforts after their initial time with TTS.
+
+Hosted by Anne Petersen, Brian Fox, and Norah Maki
+
+**Panelists include:**
+
+* 
+
+**Event agenda:**
+This panel is planned for one hour, including time for participants to ask questions of the panelists.  
+
+* 10 min introductions
+* 30m pre-planned Q&A
+* 20m open Q&A
+
+**Register and Join**
+
+
+
+
