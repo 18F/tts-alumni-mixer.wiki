@@ -8,7 +8,11 @@ Hosted by Anne Petersen, Brian Fox, and Norah Maki
 
 **Panelists include:**
 
-* 
+* Robin Carnahan
+* Cyd Harrell
+* Larry Bafundo
+* Sasha McGee
+* Zac Cohn
 
 **Event agenda:**
 This panel is planned for one hour, including time for participants to ask questions of the panelists.  
