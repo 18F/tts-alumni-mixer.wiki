@@ -22,6 +22,7 @@ This panel is planned for one hour, including time for participants to ask quest
 * 20m open Q&A
 
 **Register and Join**
+https://www.eventbrite.com/e/tts-alumni-network-mixer-tickets-127356248969
 
 
 
