@@ -26,5 +26,5 @@ This panel is planned for one hour, including time for participants to ask quest
 
 https://www.eventbrite.com/e/tts-alumni-panel-tickets-117005252861g.
 
-
+[TTS Alumni Mixer Homepage](https://github.com/18F/tts-alumni-mixer/wiki/TTS-Alumni-Mixer)
 
