@@ -11,7 +11,7 @@ Hosted by Anne Petersen, Brian Fox, and Norah Maki
 * Robin Carnahan
 * Cyd Harrell
 * Larry Bafundo
-* Sasha McGee
+* Sasha Magee
 * Zac Cohn
 
 **Event agenda:**
