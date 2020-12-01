@@ -4,7 +4,7 @@ November 17, 2020 at 4pm (ET)
 
 TTS alumni will share stories about how they continue to support local and state government IT modernization efforts after their initial time with TTS.
 
-**[Video of Event] (https://www.youtube.com/watch?v=amZkbniysu0&feature=youtu.be)**
+**[Video of Event](https://www.youtube.com/watch?v=amZkbniysu0&feature=youtu.be)**
 
 Hosted by Anne Petersen, Brian Fox, and Norah Maki
 
