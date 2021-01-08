@@ -1,1 +1,22 @@
-To be announced...
+**TTS Alumni Event**
+
+February 18, 2020 at 4pm (ET)
+
+To be announced.
+
+Hosted by Anne Petersen, Brian Fox, and Norah Maki, and Romke de Haan
+
+**Panelists include:**
+
+* TBD
+**Event agenda:**
+This panel is planned for one hour, including time for participants to ask questions of the panelists. 
+* 10 min introductions
+* 30m pre-planned Q&A
+* 20m open Q&A
+
+**Register and Join**
+
+[TTS Alumni Mixer Homepage](https://github.com/18F/tts-alumni-mixer/wiki/TTS-Alumni-Mixer)
+
+
