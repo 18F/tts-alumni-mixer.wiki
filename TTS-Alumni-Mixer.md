@@ -7,10 +7,11 @@ As a recurring event, the TTS alumni network mixer will help to:
 
 ## Upcoming mixers
 
-* [17 November 2020: Alumni state & local panel](https://github.com/18F/tts-alumni-mixer/wiki/State-and-Local-Alumni-Panel)
+* [18 February 2021: To be announced...](https://github.com/18F/tts-alumni-mixer/wiki/18-February:-To-be-announced)
 
 ## Past meetings
 
+* [17 November 2020: Alumni state & local panel](https://github.com/18F/tts-alumni-mixer/wiki/State-and-Local-Alumni-Panel) 
 * [20 August 2020: Alumni federal panel](https://github.com/18F/tts-alumni-mixer/wiki/20-August-2020:-Alumni-Panel)
 
 
