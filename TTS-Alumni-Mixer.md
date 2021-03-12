@@ -7,7 +7,7 @@ As a recurring event, the TTS alumni network mixer will help to:
 
 ## Upcoming mixers
 
-* [18 February 2021: To be announced...](https://github.com/18F/tts-alumni-mixer/wiki/18-February:-To-be-announced)
+* [26 April 2021: Login.gov](https://github.com/18F/tts-alumni-mixer/wiki/April-26th-Alumni-Mixer:-Login.gov)
 
 ## Past meetings
 
