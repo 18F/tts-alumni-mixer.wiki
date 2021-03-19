@@ -9,6 +9,7 @@ Hosted by Tom Black, Brian Fox, Norah Maki, and Romke de Haan
 * Amos Stone
 * Tom Black 
 * Julia Elman 
+* Mossadeq Zia
 * Tiffany Andrews
 
 **Event agenda:**
