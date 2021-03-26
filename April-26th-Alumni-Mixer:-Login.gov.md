@@ -1,4 +1,4 @@
-**TTS Alumni Event on login.gov**
+**TTS Alumni Event: The evolution of login.gov**
 
 April 26, 2020 at 4pm (ET)
 
