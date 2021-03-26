@@ -1,8 +1,10 @@
-**TTS Alumni Event**
+**TTS Alumni Event on login.gov**
 
 April 26, 2020 at 4pm (ET)
 
-Hosted by Tom Black, Brian Fox, Norah Maki, and Romke de Haan
+Join us to hear from folks past and present that support(ed) Login.gov!  We’ll hear about how the service got started, how it evolved over time, and how it’s poised to support state and local, as well as the team’s journey.
+
+Hosted by Tom Black, Romke de Haan, Brian Fox, and Norah Maki 
 
 **Panelists include:**
 
